@@ -1,0 +1,11 @@
+[package]
+name = "swisseph"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "Safe Rust bindings to the Swiss Ephemeris library"
+
+[dependencies]
+swisseph-sys = { path = "../swisseph-sys" }
+bitflags = "2.4"
+thiserror = "2.0"
